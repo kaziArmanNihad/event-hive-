@@ -20,6 +20,7 @@
     "sourceMap": true,
     "declaration": true,
     "declarationMap": true,
+    "noImplicitAny": true,
 
     // Stricter Typechecking Options
     // "noUncheckedIndexedAccess": true,
