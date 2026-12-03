@@ -222,3 +222,4 @@ Every endpoint follows a predictable envelope.
 | `npm run dev` | Start the development server with file watching (`tsx watch`) |
 | `npm run build` | Type-check and compile TypeScript into `dist/` |
 | `npm start` | Run the compiled production build from `dist/server.js` |
+| `npm test` | Run API verification tests (`scripts/verify-api.ts`) |
