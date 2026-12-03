@@ -3,9 +3,8 @@ import cors from "cors";
 import { AppError } from "./utils/AppError.js";
 import { errorHandler } from "./middleware/error.middleware.js";
 
-// Module routers will be mounted here in Phases 4-6:
 import authRoutes from "./modules/auth/auth.route.js";
-// import eventRoutes from './modules/event/event.route';
+import eventRoutes from './modules/event/event.route.js';
 // import bookingRoutes from './modules/booking/booking.route';
 
 const app = express();
@@ -13,9 +12,9 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
-// Mount routes here:
+// Routes
 app.use("/api/v1/auth", authRoutes);
-// app.use('/api/v1/events', eventRoutes);
+app.use('/api/v1/events', eventRoutes);
 // app.use('/api/v1/bookings', bookingRoutes);
 
 app.use((_req, _res, next) => {
