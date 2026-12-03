@@ -942,6 +942,12 @@ var booking_route_default = router3;
 var app = express();
 app.use(cors());
 app.use(express.json());
+app.get("/", (_req, res) => {
+  res.status(200).json({
+    success: true,
+    message: "EventHive API is running on the server."
+  });
+});
 app.use("/api/v1/auth", auth_route_default);
 app.use("/api/v1/events", event_route_default);
 app.use("/api/v1/bookings", booking_route_default);
